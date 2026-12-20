@@ -1,0 +1,16 @@
+{
+  "name": "Bethel Christian Centre Youth Quizzes",
+  "short_name": "BCC Quizzes",
+  "description": "Bible quizzes from Genesis to Revelation: choose a book and chapter, a level, and KJV or NKJV.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f4f5fb",
+  "theme_color": "#1d2b64",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
